@@ -27,8 +27,10 @@ Remove only the relay from this machine: its service, all tokens, its certificat
 
 ## Agent (PC)
 
-### `hfog-tcp auth TOKEN`
+### `hfog-tcp auth [TOKEN]`
 Save the token, connect to the relay and enable start on boot. Alias: `login`.
+
+Leave `TOKEN` out and it asks for it in a hidden field (shown as dots with a character count). A cut-off or wrong paste is caught straight away and asked again, up to 3 times. Scripts can pipe it in: `echo "$TOKEN" | sudo hfog-tcp auth`.
 
 | Option | What it does |
 |---|---|

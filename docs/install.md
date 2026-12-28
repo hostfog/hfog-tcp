@@ -42,6 +42,12 @@ curl -fsSL https://github.com/hostfog/hfog-tcp/releases/latest/download/install.
 
 This installs Hfog TCP, checks the token with the relay, connects, and enables start on boot.
 
+**If Hfog TCP is already installed on the PC**, run this and paste the token when asked. The input is hidden, so the token is not shown on screen or saved in your shell history:
+
+```bash
+sudo hfog-tcp auth
+```
+
 ## 3. Check
 
 On either machine:

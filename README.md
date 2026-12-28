@@ -48,6 +48,8 @@ curl -fsSL https://github.com/hostfog/hfog-tcp/releases/latest/download/install.
 
 Your PC connects, and reconnects by itself after every reboot or network drop.
 
+Already have Hfog TCP on the PC? Just run `sudo hfog-tcp auth` and paste the token when asked. The input is hidden.
+
 **3. Check it**
 
 ```bash
@@ -160,7 +162,7 @@ hfog-tcp list                           # show all tunnels
 
 | Command | What it does |
 |---|---|
-| `hfog-tcp auth TOKEN` | Connect to the relay and start on boot |
+| `hfog-tcp auth [TOKEN]` | Connect to the relay and start on boot (asks for the token if left out) |
 | `hfog-tcp add NAME PORT [LOCAL]` | Add a tunnel |
 | `hfog-tcp remove NAME` | Remove a tunnel |
 | `hfog-tcp list` | List tunnels |

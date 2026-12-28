@@ -23,6 +23,7 @@ First release.
 - `doctor` checks the relay or agent setup and prints a fix for each problem
 - Built-in help for every command (`hfog-tcp add --help`) with examples, and typo suggestions
 - Step-by-step progress for `auth` and `token`
+- `auth` without a token asks for it in a hidden field and checks each paste
 - `--json` output for `status`, `tokens` and `list`
 - Tab completion for bash, zsh and fish, and a `man hfog-tcp` page, installed with the package
 - Packages for Linux amd64 and arm64 (.deb and plain binary)
