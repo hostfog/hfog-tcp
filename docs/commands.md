@@ -14,12 +14,16 @@ Make a connect token. On the first run it also sets up and starts the relay.
 | `--name NAME` | Name for the token, e.g. the PC it is for |
 | `--addr IP` | Public address put into tokens (if auto-detect is wrong) |
 | `--port PORT` | Relay port, first run only (default `7000`) |
+| `--force` | Allow making a relay on a machine that is already an agent |
 
 ### `hfog-tcp tokens`
 List tokens with their ID, name, creation date and whether a PC is connected.
 
 ### `hfog-tcp revoke ID`
 Block a token by ID or name. The PC using it is disconnected within a few seconds and stops retrying. Firewall ports opened for it are closed.
+
+### `hfog-tcp relay remove [-y]`
+Remove only the relay from this machine: its service, all tokens, its certificate and the firewall rules it opened. An agent on the same machine keeps working. `-y` skips the question.
 
 ## Agent (PC)
 
@@ -36,6 +40,8 @@ Add a tunnel. `PORT` is the public port on the VPS. `LOCAL` is where it goes on 
 | Option | What it does |
 |---|---|
 | `--proxy-protocol` | Send the visitor's real IP to the local server (PROXY protocol v1). Enable `proxy_protocol` on that server's listener. |
+
+The relay allows public ports `80`, `443` and `1024-65535` by default. For lower ports, `add` warns you and suggests a high port. If the relay refuses a tunnel, only that tunnel is skipped; `hfog-tcp status` shows it with the reason and the fix.
 
 Examples:
 

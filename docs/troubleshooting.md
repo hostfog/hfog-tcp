@@ -33,6 +33,15 @@ The download was cut off. Run the command again.
 | `invalid or revoked token` | Make a new token on the VPS and run `auth` again |
 | `token already in use by connected PC` | Each PC needs its own token: `sudo hfog-tcp token --name pc2` |
 | `port 80: already in use` | Another program uses that port on the VPS. Stop it, or change the tunnel's port |
+| `✖ NAME not opened: port 888 is not allowed` | Only that tunnel is skipped. Use a port from 1024 up: run the `fix:` command shown in `hfog-tcp status` |
+| `this machine is connected to a relay as an agent` | You ran `hfog-tcp token` on the home PC. Run it on the VPS instead |
+
+## A relay is running on the home PC
+If `hfog-tcp status` on your home PC shows a **Relay** section, a relay was set up there by mistake. Remove only the relay; the agent keeps working:
+
+```bash
+sudo hfog-tcp relay remove
+```
 
 ## Website does not load
 

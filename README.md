@@ -153,6 +153,7 @@ hfog-tcp list                           # show all tunnels
 | `hfog-tcp token [--name NAME]` | Make a connect token (sets up the relay on first run) |
 | `hfog-tcp tokens` | List tokens and which PCs are connected |
 | `hfog-tcp revoke ID` | Block a token; its PC goes offline within seconds |
+| `hfog-tcp relay remove` | Remove the relay from this machine |
 
 **On your PC (agent)**
 
@@ -237,6 +238,12 @@ Issue a Let's Encrypt certificate on your PC as usual. Port 80 comes through the
 <summary><b>Why can't I log in as root over SSH?</b></summary>
 
 Ubuntu blocks root password logins by default. Log in as your normal user and run <code>sudo -i</code>, or set up an SSH key. See <a href="docs/ssh.md">SSH</a>.
+</details>
+
+<details>
+<summary><b>Why does a tunnel say "not opened"?</b></summary>
+
+The relay allows ports 80, 443 and 1024–65535 by default. Other tunnels keep working; <code>hfog-tcp status</code> shows the exact fix, e.g. use port 10888 instead of 888.
 </details>
 
 <details>

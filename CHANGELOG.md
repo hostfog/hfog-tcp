@@ -16,6 +16,10 @@ First release.
 - Automatic `ufw` rules for tunnel ports
 - One token per PC; a dead connection is replaced straight away
 - Optional PROXY protocol v1 for real visitor IPs
+- A tunnel the relay can't open is skipped on its own; the other tunnels keep working, and `status` shows the reason with the exact fix
+- `add` warns when a public port below 1024 (other than 80/443) is likely to be refused, and suggests a high port
+- `token` refuses to run on a machine that is already an agent (home PC) unless `--force` is given
+- `relay remove` removes only the relay from a machine, keeping any agent
 - Packages for Linux amd64 and arm64 (.deb and plain binary)
 
 [1.0.0]: https://github.com/hostfog/hfog-tcp/releases/tag/v1.0.0
