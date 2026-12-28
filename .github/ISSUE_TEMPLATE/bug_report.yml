@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in Hfog TCP is not working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please check [Troubleshooting](https://github.com/hostfog/hfog-tcp/blob/main/docs/troubleshooting.md) first.
+        **Security problems:** do not post them here, email support@hostfog.io.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Installer
+        - Relay (VPS)
+        - Agent (PC)
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `hfog-tcp version`
+      placeholder: hfog-tcp 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Ubuntu 24.04, amd64
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Output of `hfog-tcp status`
+      description: Remove IP addresses if you prefer. Never paste tokens.
+      render: text
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Last lines of `hfog-tcp logs` or the installer output. Never paste tokens.
+      render: text

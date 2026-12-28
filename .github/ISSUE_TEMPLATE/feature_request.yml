@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an idea for Hfog TCP
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: Describe the situation and what is hard or missing today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How you would like it to work, e.g. a new command or option.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Part of Hfog TCP
+      options:
+        - Installer
+        - Relay (VPS)
+        - Agent (PC)
+        - Docs
+        - Other

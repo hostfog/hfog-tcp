@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/hostfog/hfog-tcp/blob/main/docs/README.md
+    about: Install guide, commands and troubleshooting
+  - name: Questions and ideas
+    url: https://github.com/hostfog/hfog-tcp/discussions
+    about: Ask a question or share how you use Hfog TCP
+  - name: Security problem
+    url: https://github.com/hostfog/hfog-tcp/blob/main/SECURITY.md
+    about: Report privately by email, not as an issue

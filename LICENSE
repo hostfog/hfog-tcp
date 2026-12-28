@@ -1,0 +1,15 @@
+Hfog TCP
+Copyright (c) 2026 HostFog Ltd. All rights reserved.
+
+You may download, install and use the released Hfog TCP binaries and
+packages. You may not copy, modify, reverse engineer, resell or
+redistribute them except as allowed by a written licence from
+HostFog Ltd.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+HostFog Ltd · support@hostfog.io · hostfog.io
+
+Third-party components (used under their own licences):
+  github.com/hashicorp/yamux  Mozilla Public License 2.0
+  gopkg.in/yaml.v3            MIT and Apache License 2.0
