@@ -109,6 +109,7 @@ More, including SSH keys and root login: [docs/ssh.md](docs/ssh.md)
 | **Automatic firewall** | Tunnel ports open in `ufw` when your PC connects and close when removed. |
 | **Revoke in seconds** | Block a lost or old PC with one command. |
 | **Live status** | Connections, tunnels and traffic at a glance. |
+| **Built-in doctor** | `hfog-tcp doctor` checks everything and tells you the exact fix. |
 | **Real visitor IPs** | Optional PROXY protocol so your web server logs the real address. |
 | **Home IP stays private** | Visitors only ever see the VPS address. |
 
@@ -169,10 +170,13 @@ hfog-tcp list                           # show all tunnels
 
 | Command | What it does |
 |---|---|
-| `hfog-tcp status` | Connection, tunnels and traffic |
+| `hfog-tcp status` | Connection, tunnels and traffic (`--json` for scripts) |
+| `hfog-tcp doctor` | Check the setup and print a fix for each problem |
 | `hfog-tcp logs` | Live logs |
 | `hfog-tcp restart` | Restart the service |
 | `hfog-tcp uninstall` | Remove services, tokens and settings |
+
+Every command has built-in help with examples: `hfog-tcp add --help`. Tab completion (bash, zsh, fish) and `man hfog-tcp` are installed with the package.
 
 Every command and option: [docs/commands.md](docs/commands.md)
 

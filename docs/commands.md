@@ -2,7 +2,7 @@
 
 [← Docs](README.md)
 
-Commands that change settings need `sudo`.
+Commands that change settings need `sudo`. Every command has its own help with examples: `hfog-tcp <command> --help`. A typo gets a suggestion (`hfog-tcp stauts` → *Did you mean status?*).
 
 ## Relay (VPS)
 
@@ -60,6 +60,20 @@ List tunnels. Alias: `ls`.
 Disconnect, delete the token and disable start on boot.
 
 ## Both
+
+### `hfog-tcp doctor`
+Checks this machine and prints a fix under each problem. On the VPS: relay service, relay port, certificate, tokens, firewall. On the PC: service, relay reachable (with latency), token, connection, and whether each tunnel's local service is actually running. Exits with code 1 if it finds a problem, so it can be used in scripts.
+
+### `hfog-tcp completion bash|zsh|fish`
+Prints the tab-completion script. The `.deb` installs it for all three shells. Plain-binary installs:
+
+```bash
+hfog-tcp completion bash | sudo tee /etc/bash_completion.d/hfog-tcp
+```
+
+### `--json`
+`status`, `tokens` and `list` accept `--json` for scripts and monitoring.
+
 
 | Command | What it does |
 |---|---|

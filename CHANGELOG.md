@@ -20,6 +20,11 @@ First release.
 - `add` warns when a public port below 1024 (other than 80/443) is likely to be refused, and suggests a high port
 - `token` refuses to run on a machine that is already an agent (home PC) unless `--force` is given
 - `relay remove` removes only the relay from a machine, keeping any agent
+- `doctor` checks the relay or agent setup and prints a fix for each problem
+- Built-in help for every command (`hfog-tcp add --help`) with examples, and typo suggestions
+- Step-by-step progress for `auth` and `token`
+- `--json` output for `status`, `tokens` and `list`
+- Tab completion for bash, zsh and fish, and a `man hfog-tcp` page, installed with the package
 - Packages for Linux amd64 and arm64 (.deb and plain binary)
 
 [1.0.0]: https://github.com/hostfog/hfog-tcp/releases/tag/v1.0.0

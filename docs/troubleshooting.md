@@ -2,7 +2,7 @@
 
 [← Docs](README.md)
 
-Start with `hfog-tcp status` on both machines. `hfog-tcp logs` shows what is happening live.
+**Start with `sudo hfog-tcp doctor`** on both machines. It checks everything and prints the exact fix for each problem. `hfog-tcp status` shows the connection and `hfog-tcp logs` shows what is happening live.
 
 ## Install
 
